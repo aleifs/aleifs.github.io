@@ -14,6 +14,7 @@ index.html              Home / about
 publications/           Research — published, working papers, work in progress
 teaching/               Courses taught
 talks/                  Conference presentations, seminars, panels
+media/                  Columns, policy writing and press coverage
 cv/                     Curriculum vitae (summary + link to the PDF)
 contact/                Contact details
 404.html                Not-found page
@@ -40,13 +41,15 @@ Everything is hand-edited HTML — open the relevant file and change the markup.
   `files/` and point the `.link-btn` at it.
 - **Add a talk** — copy an `<li class="talk">` block in
   [`talks/index.html`](talks/index.html); the list is newest first.
+- **Add a column or a press item** — in [`media/index.html`](media/index.html): copy an
+  `<li class="pub">` block for a text, or an `<li>` of the `pub-media` list for coverage.
 - **Add a course** — copy an `<li>` in the relevant `<ul class="course-list">` in
   [`teaching/index.html`](teaching/index.html).
 - **Change colours or spacing** — edit the custom properties in the `:root` and
   `:root[data-theme="dark"]` blocks at the top of `css/style.css`. Both themes must be
   updated together.
 - **The header and footer are duplicated in every page.** If you change the navigation,
-  change it in all seven HTML files.
+  change it in all nine HTML files (the private page included).
 
 ## Private files
 

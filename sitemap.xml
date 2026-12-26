@@ -17,6 +17,10 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://aleisantos.com/media/</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://aleisantos.com/cv/</loc>
     <changefreq>monthly</changefreq>
   </url>

@@ -166,7 +166,7 @@ li::marker { color: var(--text-faint); }
 }
 
 .page-narrow {
-  width: min(100%, 760px);
+  width: min(100% - 2.5rem, 760px);
 }
 
 .page-head {
